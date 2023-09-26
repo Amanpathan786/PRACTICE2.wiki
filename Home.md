@@ -12,5 +12,3 @@
 
 ## HEADING2
 Pathan's
-### HEADING3
-HGRDUGHKUD
