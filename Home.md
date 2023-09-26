@@ -1,1 +1,1 @@
-Welcome to the PRACTICE2 wiki!
+# Welcome to the PRACTICE2 wiki!
